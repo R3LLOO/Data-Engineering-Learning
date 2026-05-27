@@ -1,0 +1,20 @@
+[
+    {
+        "name":"Sam",
+        "age":10,
+        "city":"JOHANNESBURG",
+        "age_next_year":11
+    },
+    {
+        "name":"Lily",
+        "age":12,
+        "city":"CAPE TOWN",
+        "age_next_year":13
+    },
+    {
+        "name":"John",
+        "age":11,
+        "city":"DURBAN",
+        "age_next_year":12
+    }
+]
